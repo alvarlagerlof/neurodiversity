@@ -9,6 +9,7 @@
     "automergeType": "pr"
   },
   "schedule": ["every weekend"],
+  "prHourlyLimit": 8,
   "vulnerabilityAlerts": {
     "schedule": null
   },
