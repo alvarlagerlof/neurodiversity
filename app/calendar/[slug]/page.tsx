@@ -7,7 +7,7 @@ import { Button } from "../../components/Button";
 import { Header } from "../../components/Header";
 import { Main } from "../../components/Main";
 import { Typography } from "../../components/Typography";
-import { allEvents, allPages, Event } from ".contentlayer/generated";
+import { allEvents, allPages, Event } from "contentlayer/generated";
 
 export async function generateMetadata(props: {
   params: Promise<{ slug: string }>;

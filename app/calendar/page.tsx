@@ -7,7 +7,7 @@ import { Main } from "../components/Main";
 import { Typography } from "../components/Typography";
 import { EventItem } from "./components/EventItem";
 import newIcon from "./icons/new.svg";
-import { allEvents, Event } from ".contentlayer/generated";
+import { allEvents, Event } from "contentlayer/generated";
 
 export const metadata: Metadata = {
   title: "Neurological Awareness Calendar - Neurodiversity Wiki",

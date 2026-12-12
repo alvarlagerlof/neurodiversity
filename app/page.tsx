@@ -6,7 +6,7 @@ import { LinkGrid } from "./components/LinkGrid";
 import { LinkGridItem } from "./components/LinkGridItem";
 import { Main } from "./components/Main";
 import { Typography } from "./components/Typography";
-import { allPages } from ".contentlayer/generated";
+import { allPages } from "contentlayer/generated";
 
 export const metadata: Metadata = {
   title: "Neurodiversity Wiki: Learn about neurological conditions",
