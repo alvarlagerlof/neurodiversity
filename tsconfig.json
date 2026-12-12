@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
     "target": "es5",
     "lib": [
       "dom",
@@ -14,7 +13,7 @@
     "noEmit": true,
     "esModuleInterop": true,
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "react-jsx",
@@ -27,6 +26,9 @@
     "paths": {
       "contentlayer/generated": [
         "./.contentlayer/generated"
+      ],
+      "app/*": [
+        "./app/*"
       ]
     },
     "strictNullChecks": true
