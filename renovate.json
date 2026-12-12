@@ -13,7 +13,9 @@
   "vulnerabilityAlerts": {
     "schedule": null
   },
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "rebaseWhen": "conflicted",
   "packageRules": [
     {
@@ -24,16 +26,16 @@
       "matchUpdateTypes": ["major"]
     },
     {
-      "matchPackagePatterns": ["contentlayer"],
-      "groupName": "contentlayer packages"
+      "groupName": "contentlayer packages",
+      "matchPackageNames": ["/contentlayer/"]
     },
     {
-      "matchPackagePatterns": ["react", "react-dom"],
-      "groupName": "react"
+      "groupName": "react",
+      "matchPackageNames": ["/react/", "/react-dom/"]
     },
     {
-      "matchPackagePatterns": ["next"],
-      "groupName": "next"
+      "groupName": "next",
+      "matchPackageNames": ["/next/"]
     }
   ]
 }
