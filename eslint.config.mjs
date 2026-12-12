@@ -48,6 +48,12 @@ const eslintConfig = defineConfig([
     "node_modules/**",
     "dist/**",
   ]),
+  {
+    files: ["**/*.mdx"],
+    rules: {
+      "no-undef": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;
