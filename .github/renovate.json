@@ -12,6 +12,7 @@
   "vulnerabilityAlerts": {
     "schedule": null
   },
+  "dependencyDashboard": true,
   "rebaseWhen": "conflicted",
   "packageRules": [
     {
