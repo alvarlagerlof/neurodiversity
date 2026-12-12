@@ -8,6 +8,7 @@
     "automerge": true,
     "automergeType": "pr"
   },
+  "minimumReleaseAge": "1 day",
   "schedule": ["every weekend"],
   "prHourlyLimit": 8,
   "vulnerabilityAlerts": {
