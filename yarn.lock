@@ -2583,17 +2583,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/og@npm:1.0.3":
-  version: 1.0.3
-  resolution: "@vercel/og@npm:1.0.3"
+"@vercel/og@npm:1.4.0":
+  version: 1.4.0
+  resolution: "@vercel/og@npm:1.4.0"
   dependencies:
     "@resvg/resvg-wasm": "npm:2.4.1"
-    satori: "npm:0.33.5"
+    satori: "npm:0.67.0"
     sharp: "npm:^0.35.3"
   dependenciesMeta:
     sharp:
       optional: true
-  checksum: 10c0/8c75caf12a9d78d26d2e58b2495e738a5a9642d2f1332c79adb6fb367e86a1adb14e8c5bbf83e73faac42622adfd4f88fe15c6368121a85cf682b984367f54c2
+  checksum: 10c0/0aaff027405f46a26e7b03d35496365b3f4fdcb952cc517f558a164f44bacff4aa7f96335fd193beec1b1460bf03ebcb6d5c21749ff04eddf009dfc0a21b6789
   languageName: node
   linkType: hard
 
@@ -3202,13 +3202,6 @@ __metadata:
   version: 0.1.0
   resolution: "css-background-parser@npm:0.1.0"
   checksum: 10c0/1065f975b766db95a81599e4e0559abb6c2ddbeb57eeff0de92851cd7e614a832185e81acb92115279c2bd437e8095d7b3cd07d0e1178ddc85f46418cf40a53f
-  languageName: node
-  linkType: hard
-
-"css-box-shadow@npm:1.0.0-3":
-  version: 1.0.0-3
-  resolution: "css-box-shadow@npm:1.0.0-3"
-  checksum: 10c0/320e90230d66cad98b4a9858b5704765f7eecfe4e7dc8198903634653384ba182fbe2d2ce689ed574812d4107c9f7f0ec68b3d58074bd9450dc5d5c81105c170
   languageName: node
   linkType: hard
 
@@ -4365,14 +4358,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fflate@npm:0.7.3":
-  version: 0.7.3
-  resolution: "fflate@npm:0.7.3"
-  checksum: 10c0/d116debcc828ca8860f78753e9472c3e0f14bc52cd2aab8bbcb01fd86577147993127317b8271d5f6eaaa821680e21adfa1e163211863300abfed6e006fc1d95
-  languageName: node
-  linkType: hard
-
-"fflate@npm:^0.7.3":
+"fflate@npm:0.7.5, fflate@npm:^0.7.3":
   version: 0.7.5
   resolution: "fflate@npm:0.7.5"
   checksum: 10c0/dd49302136bbe63d5e26a1e2ce7f2c9ff73a2c7eb591af433a20a4fd840e4914c7cad863945162067ec87dd871baa9250b755d06650f59c86b2d72dde4042f58
@@ -4680,13 +4666,6 @@ __metadata:
     section-matter: "npm:^1.0.0"
     strip-bom-string: "npm:^1.0.0"
   checksum: 10c0/e38489906dad4f162ca01e0dcbdbed96d1a53740cef446b9bf76d80bec66fa799af07776a18077aee642346c5e1365ed95e4c91854a12bf40ba0d4fb43a625a6
-  languageName: node
-  linkType: hard
-
-"harfbuzzjs@npm:0.10.0":
-  version: 0.10.0
-  resolution: "harfbuzzjs@npm:0.10.0"
-  checksum: 10c0/acc0cdcadb76de6ebe127468a30e7b9926edd9582fc1f0e966b0bbf955d9c5bb756de0d801344105da9d78357a86789ea3467d0ae2c37a075aef41c445a847a3
   languageName: node
   linkType: hard
 
@@ -7022,7 +7001,7 @@ __metadata:
     "@tailwindcss/postcss": "npm:4.3.5"
     "@trivago/prettier-plugin-sort-imports": "npm:7.0.0"
     "@types/react": "npm:19.3.4"
-    "@vercel/og": "npm:1.0.3"
+    "@vercel/og": "npm:1.4.0"
     contentlayer: "npm:0.3.4"
     eslint: "npm:10.17.0"
     eslint-config-next: "npm:16.5.3"
@@ -8108,24 +8087,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"satori@npm:0.33.5":
-  version: 0.33.5
-  resolution: "satori@npm:0.33.5"
+"satori@npm:0.67.0":
+  version: 0.67.0
+  resolution: "satori@npm:0.67.0"
   dependencies:
     "@shuding/opentype.js": "npm:1.4.0-beta.0"
     css-background-parser: "npm:^0.1.0"
-    css-box-shadow: "npm:1.0.0-3"
     css-gradient-parser: "npm:^0.0.17"
     css-to-react-native: "npm:^3.0.0"
     emoji-regex-xs: "npm:^2.0.1"
     escape-html: "npm:^1.0.3"
-    fflate: "npm:0.7.3"
-    harfbuzzjs: "npm:0.10.0"
+    fflate: "npm:0.7.5"
     linebreak: "npm:^1.1.0"
     parse-css-color: "npm:^0.2.1"
     postcss-value-parser: "npm:^4.2.0"
-    yoga-layout: "npm:^3.2.1"
-  checksum: 10c0/8bb25d4b0f03d44dfa864eeb9e9c174cee49ab72f914f0952923bcea46695ffe9957993a36869ee541fb972af94b6e2e360beef3a2fab8aad8773f8a212ac892
+  checksum: 10c0/86958f3cfffce360f1f96643142fcb9a1c50860755ae11f8e64829f5313b184fca0d63d6e80d373dd4a65164aae59c05bbe5b93e78018c8a3debcc3abb4c3f4f
   languageName: node
   linkType: hard
 
@@ -9524,13 +9500,6 @@ __metadata:
   version: 0.1.0
   resolution: "yocto-queue@npm:0.1.0"
   checksum: 10c0/dceb44c28578b31641e13695d200d34ec4ab3966a5729814d5445b194933c096b7ced71494ce53a0e8820685d1d010df8b2422e5bf2cdea7e469d97ffbea306f
-  languageName: node
-  linkType: hard
-
-"yoga-layout@npm:^3.2.1":
-  version: 3.2.1
-  resolution: "yoga-layout@npm:3.2.1"
-  checksum: 10c0/9001e51be993c85e03757e5a04a2b61b8b30c9e5a7865d0156ca87a6431a3b717d51eb4990bfe588189fcfeac688dd9c3de707bbd50d1c344a84e63974cc54a8
   languageName: node
   linkType: hard
 
