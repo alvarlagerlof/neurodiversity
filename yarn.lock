@@ -3802,7 +3802,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-mdx@npm:3.10.3":
+"eslint-mdx@npm:3.10.3, eslint-mdx@npm:^3.10.3":
   version: 3.10.3
   resolution: "eslint-mdx@npm:3.10.3"
   dependencies:
@@ -3830,37 +3830,6 @@ __metadata:
     "@types/estree":
       optional: true
   checksum: 10c0/67ea83c018f4a77ba6f6c9a1dd1ca5288fad2a73415f0ae2bd4f8b845af4b22c7461afc20b3d2d2b0c30857d16e09b80d07a28ea070dd23e1860703577018397
-  languageName: node
-  linkType: hard
-
-"eslint-mdx@npm:^3.10.2":
-  version: 3.10.2
-  resolution: "eslint-mdx@npm:3.10.2"
-  dependencies:
-    acorn: "npm:^8.19.2"
-    acorn-jsx: "npm:^5.3.2"
-    devlop: "npm:^1.1.0"
-    eslint-scope: "npm:^8.4.0 || ^9.1.3"
-    eslint-visitor-keys: "npm:^4.2.0 || ^5.0.1"
-    espree: "npm:^9.6.1 || ^10.4.0 || ^11.2.0"
-    estree-util-visit: "npm:^2.0.0"
-    mdast-util-from-markdown: "npm:^2.1.0"
-    remark-mdx: "npm:^3.1.1"
-    remark-parse: "npm:^11.0.0"
-    remark-stringify: "npm:^11.0.0"
-    synckit: "npm:^0.12.3"
-    unified: "npm:^11.0.5"
-    unified-engine: "npm:^11.3.0 || ^12.0.1"
-    unist-util-visit: "npm:^5.2.0"
-    unist-util-visit-parents: "npm:^6.1.0"
-    vfile: "npm:^6.0.3"
-  peerDependencies:
-    "@types/estree": ^1.0.10
-    eslint: ">=8.0.0"
-  peerDependenciesMeta:
-    "@types/estree":
-      optional: true
-  checksum: 10c0/38af958879e8cd5cc69e6c1254d1d7d26c11262ac7bac2748a7de423aca7efbaa27028a5b8496ba5b119bc4238db7a75f5579d2097104ea0e555c4628d41c4c1
   languageName: node
   linkType: hard
 
@@ -3930,12 +3899,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-mdx@npm:3.10.2":
-  version: 3.10.2
-  resolution: "eslint-plugin-mdx@npm:3.10.2"
+"eslint-plugin-mdx@npm:3.10.3":
+  version: 3.10.3
+  resolution: "eslint-plugin-mdx@npm:3.10.3"
   dependencies:
     collapse-white-space: "npm:^2.1.0"
-    eslint-mdx: "npm:^3.10.2"
+    eslint-mdx: "npm:^3.10.3"
     mdast-util-mdx: "npm:^3.0.0"
     micromark-util-normalize-identifier: "npm:^2.0.1"
     prettier-linter-helpers: "npm:^1.0.1"
@@ -3945,7 +3914,7 @@ __metadata:
     vfile: "npm:^6.0.3"
   peerDependencies:
     eslint: ">=8.0.0"
-  checksum: 10c0/6418bb8db469adad11c602e5ace2861102afd0caa49b06dc9277ce3850c762508e7f188c1e79f7aa42d29ae9fc5253ec035a8d7b6217ee10bf2af70f4116812b
+  checksum: 10c0/11004a44836b411468fa2df60fbf82f881e33aacc83c46db5f790e14c573dd16c8adfaca1e8a8fcebe8adb7ba6b91e008a1283ede071d17c12faf5580bc53573
   languageName: node
   linkType: hard
 
@@ -7051,7 +7020,7 @@ __metadata:
     eslint-config-prettier: "npm:10.2.0"
     eslint-mdx: "npm:3.10.3"
     eslint-plugin-import: "npm:2.32.0"
-    eslint-plugin-mdx: "npm:3.10.2"
+    eslint-plugin-mdx: "npm:3.10.3"
     eslint-plugin-prettier: "npm:5.5.7"
     fs: "npm:0.0.1-security"
     fs-extra: "npm:11.4.1"
