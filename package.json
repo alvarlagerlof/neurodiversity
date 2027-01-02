@@ -36,7 +36,7 @@
     "@types/react": "19.3.4",
     "eslint": "10.17.0",
     "eslint-config-next": "16.5.3",
-    "eslint-config-prettier": "10.2.0",
+    "eslint-config-prettier": "10.3.0",
     "eslint-mdx": "3.10.3",
     "eslint-plugin-import": "2.32.0",
     "eslint-plugin-mdx": "3.10.2",
